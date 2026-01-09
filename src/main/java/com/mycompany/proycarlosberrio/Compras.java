@@ -16,9 +16,11 @@ public class Compras {
         //Calculos 
         double TotalCompras=Compra1+Compra2+Compra3;
         double PromedioCompras=TotalCompras/3;
+        double Cuotas=TotalCompras/12;
         //Resultados
         System.out.println("Nombre  del  Cliente: " + nombreCliente);
         System.out.println("Total Compras: " + TotalCompras);
         System.out.println("promedio de Compras: " + PromedioCompras);
+        System.out.println("Pago en 12 Cuotas: " + Cuotas);
         }
 }
